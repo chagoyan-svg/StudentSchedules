@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12324a"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Student Schedule</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="icon" href="icons/icon-192.png"><link rel="stylesheet" href="styles.css">
+<script defer src="vendor/zxing.min.js"></script><script defer src="vendor/fflate.js"></script><script defer src="core.js"></script><script defer src="app.js"></script>
+</head><body>
+<header class="topbar"><div class="topinner"><button id="home" class="brand" aria-label="Student Schedule home"><img src="icons/icon-192.png" alt=""><span>Student Schedule<small>Student services</small></span></button><div class="topactions"><span id="network" class="connection">Offline</span><button id="settings" class="iconbutton" aria-label="Settings">⚙</button></div></div></header>
+<main id="main" tabindex="-1"><div class="loading">Opening local workspace…</div></main>
+<footer><span>Student Schedule · PWA v0.1</span><span>Device-local roster</span></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="rosterFile" accept=".csv,text/csv" hidden>
+<input type="file" id="gradesFile" accept=".csv,text/csv" hidden>
+<input type="file" id="photosFile" accept="image/*,.jpg,.jpeg,.png,.webp,.zip,application/zip" multiple hidden>
+<input type="file" id="photosFolder" webkitdirectory multiple hidden>
+<input type="file" id="backupFile" accept=".ssbackup,application/json" hidden>
+<dialog id="photoDialog"><button id="closePhoto" class="button secondary">Close</button><img id="fullPhoto" alt="Student photograph"></dialog>
+<dialog id="passwordDialog"><form method="dialog"><h2 id="passwordTitle">Backup passphrase</h2><p id="passwordInfo"></p><label for="passwordValue">Passphrase</label><input id="passwordValue" type="password" minlength="12" autocomplete="off" required><div class="actions"><button value="cancel" formnovalidate class="button secondary">Cancel</button><button value="ok" class="button primary">Continue</button></div></form></dialog>
+</body></html>
